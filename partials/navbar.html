@@ -1,0 +1,43 @@
+<header class="fc-navbar" id="fcHeader">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" aria-label="Fresh Consultant">
+        <img id="fcLogo" src="assets/img/logo.svg" alt="Fresh Consultant" height="56">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#fcNav" aria-controls="fcNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-1"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="fcNav">
+        <ul class="navbar-nav me-auto ms-lg-5 gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="tentang-kami.html">Tentang Kami</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Pelatihan</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="daftar-pelatihan.html">Semua Pelatihan</a></li>
+              <li><a class="dropdown-item" href="daftar-pelatihan.html#sertifikasi">Sertifikasi</a></li>
+              <li><a class="dropdown-item" href="daftar-pelatihan.html#non-sertifikasi">Non Sertifikasi</a></li>
+              <li><a class="dropdown-item" href="pendaftaran-pelatihan.html">Pendaftaran Pelatihan</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="artikel.html">Artikel</a></li>
+          <li class="nav-item"><a class="nav-link" href="aktivitas.html">Aktivitas</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+          <button class="btn-search" type="button" aria-label="Cari" data-bs-toggle="modal" data-bs-target="#fcSearch"><i class="bi bi-search"></i></button>
+          <a href="kontak.html" class="btn btn-fc">Hubungi Kami</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<div class="modal fade" id="fcSearch" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content p-3">
+    <form role="search" action="daftar-pelatihan.html" method="get" class="d-flex gap-2">
+      <input type="search" name="q" class="form-control fc-input" placeholder="Cari pelatihan atau kompetensi..." aria-label="Cari">
+      <button class="btn btn-fc" type="submit">Cari</button>
+    </form>
+  </div></div>
+</div>

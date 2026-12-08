@@ -1,0 +1,462 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontak – Fresh Consultant</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="assets/css/main.css" rel="stylesheet">
+
+<style>
+.contact-hero {
+    background: linear-gradient(135deg, #eff6ff, #ffffff);
+    padding: 85px 0 65px;
+}
+
+.contact-subtitle {
+    max-width: 650px;
+    margin: auto;
+    color: #6b7280;
+    line-height: 1.8;
+}
+
+.contact-card {
+    background: #fff;
+    padding: 28px;
+    border-radius: 16px;
+    height: 100%;
+    box-shadow: 0 5px 25px rgba(0,0,0,.06);
+    transition: .3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,.1);
+}
+
+.contact-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eff6ff;
+    color: var(--fc-blue);
+    border-radius: 14px;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.contact-card h5 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+}
+
+.contact-card p {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+.contact-card a {
+    color: var(--fc-blue);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.contact-form {
+    background: #fff;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 5px 30px rgba(0,0,0,.06);
+}
+
+.contact-form .form-control {
+    padding: 12px 15px;
+    border-radius: 9px;
+    border: 1px solid #e5e7eb;
+    font-size: 14px;
+}
+
+.contact-form .form-control:focus {
+    border-color: var(--fc-blue);
+    box-shadow: 0 0 0 3px rgba(30,100,200,.1);
+}
+
+.contact-form label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.contact-map {
+    border-radius: 18px;
+    overflow: hidden;
+    height: 350px;
+    box-shadow: 0 5px 25px rgba(0,0,0,.07);
+}
+
+.contact-map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.contact-cta {
+    background: #f3f7fc;
+    padding: 55px 25px;
+    border-radius: 20px;
+}
+
+@media(max-width:576px) {
+    .contact-hero {
+        padding: 65px 0 45px;
+    }
+
+    .contact-form {
+        padding: 23px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div data-include="partials/navbar.html"></div>
+
+<main id="main">
+
+<!-- Hero Section -->
+<section class="contact-hero">
+    <div class="container text-center">
+
+        <span class="text-uppercase fw-bold"
+              style="color:var(--fc-blue);font-size:12px;letter-spacing:1px">
+            <i class="bi bi-chat-dots me-1"></i>
+            Hubungi Kami
+        </span>
+
+        <h1 class="section-title mt-3">
+            Kontak Fresh Consultant
+        </h1>
+
+        <p class="contact-subtitle mt-3">
+            Kami siap membantu Anda mendapatkan informasi mengenai
+            program pelatihan, layanan konsultasi, dan berbagai
+            kebutuhan pengembangan kompetensi.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- Informasi Kontak -->
+<section class="py-5">
+    <div class="container py-3">
+
+        <div class="text-center mb-5">
+            <h2 class="section-title">Informasi Kontak</h2>
+            <p class="text-muted">
+                Hubungi kami melalui informasi berikut.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Telepon -->
+            <div class="col-md-6 col-lg-4">
+                <div class="contact-card">
+
+                    <div class="contact-icon">
+                        <i class="bi bi-telephone"></i>
+                    </div>
+
+                    <h5>Telepon</h5>
+
+                    <p>
+                        Hubungi tim kami untuk mendapatkan
+                        informasi lebih lanjut.
+                    </p>
+
+                    <a href="tel:+622744221986">
+                        (0274) 422-1986
+                        <i class="bi bi-arrow-up-right ms-1"></i>
+                    </a>
+
+                </div>
+            </div>
+
+
+            <!-- Email -->
+            <div class="col-md-6 col-lg-4">
+                <div class="contact-card">
+
+                    <div class="contact-icon">
+                        <i class="bi bi-envelope"></i>
+                    </div>
+
+                    <h5>Email</h5>
+
+                    <p>
+                        Kirim pertanyaan atau permintaan informasi
+                        melalui email kami.
+                    </p>
+
+                    <a href="mailto:fresh_consultant@yahoo.com">
+                        fresh_consultant@yahoo.com
+                        <i class="bi bi-arrow-up-right ms-1"></i>
+                    </a>
+
+                </div>
+            </div>
+
+
+            <!-- Alamat -->
+            <div class="col-md-12 col-lg-4">
+                <div class="contact-card">
+
+                    <div class="contact-icon">
+                        <i class="bi bi-geo-alt"></i>
+                    </div>
+
+                    <h5>Alamat Kantor</h5>
+
+                    <p>
+                        Kunjungi kantor Fresh Consultant
+                        untuk informasi dan konsultasi.
+                    </p>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=Perum+Nitikan+Jaya+Residence+Jl+Nitikan+Baru+Umbulharjo+Yogyakarta+55162"
+                       target="_blank">
+                        Lihat Lokasi
+                        <i class="bi bi-arrow-up-right ms-1"></i>
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Form dan Lokasi -->
+<section class="py-5" style="background:#f8fafc">
+    <div class="container py-3">
+
+        <div class="row g-5">
+
+            <!-- Form Kontak -->
+            <div class="col-lg-6">
+
+                <div class="contact-form">
+
+                    <span class="text-uppercase fw-bold"
+                          style="color:var(--fc-blue);font-size:12px">
+                        Kirim Pesan
+                    </span>
+
+                    <h3 class="fw-bold mt-2 mb-2">
+                        Ada yang Bisa Kami Bantu?
+                    </h3>
+
+                    <p class="text-muted small mb-4">
+                        Silakan isi formulir berikut untuk menghubungi
+                        tim Fresh Consultant melalui email.
+                    </p>
+
+                    <form id="contactForm">
+
+                        <div class="mb-3">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text"
+                                   class="form-control"
+                                   id="name"
+                                   placeholder="Masukkan nama lengkap"
+                                   required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email">Alamat Email</label>
+                            <input type="email"
+                                   class="form-control"
+                                   id="email"
+                                   placeholder="nama@email.com"
+                                   required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="subject">Subjek</label>
+                            <input type="text"
+                                   class="form-control"
+                                   id="subject"
+                                   placeholder="Masukkan subjek pesan"
+                                   required>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="message">Pesan</label>
+                            <textarea class="form-control"
+                                      id="message"
+                                      rows="5"
+                                      placeholder="Tuliskan pesan Anda..."
+                                      required></textarea>
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-fc w-100">
+
+                            <i class="bi bi-send me-2"></i>
+                            Kirim Pesan
+
+                        </button>
+
+                    </form>
+
+                </div>
+            </div>
+
+
+            <!-- Google Maps -->
+            <div class="col-lg-6">
+
+                <div class="mb-4">
+
+                    <span class="text-uppercase fw-bold"
+                          style="color:var(--fc-blue);font-size:12px">
+                        Lokasi Kami
+                    </span>
+
+                    <h3 class="fw-bold mt-2">
+                        Kunjungi Kantor Kami
+                    </h3>
+
+                    <p class="text-muted small">
+                        Perum Nitikan Jaya Residence,
+                        Jl. Nitikan Baru, Umbulharjo,
+                        Yogyakarta 55162.
+                    </p>
+
+                </div>
+
+                <div class="contact-map">
+
+                    <iframe
+                        src="https://maps.google.com/maps?q=Perum%20Nitikan%20Jaya%20Residence%2C%20Jl.%20Nitikan%20Baru%2C%20Umbulharjo%2C%20Yogyakarta&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen>
+                    </iframe>
+
+                </div>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=Perum+Nitikan+Jaya+Residence+Jl+Nitikan+Baru+Umbulharjo+Yogyakarta+55162"
+                   target="_blank"
+                   class="btn btn-outline-primary mt-3">
+
+                    <i class="bi bi-geo-alt me-2"></i>
+                    Buka Google Maps
+
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- CTA -->
+<section class="py-5">
+    <div class="container">
+
+        <div class="contact-cta text-center">
+
+            <i class="bi bi-mortarboard display-4"
+               style="color:var(--fc-blue)"></i>
+
+            <h3 class="fw-bold mt-3">
+                Tertarik Mengikuti Program Pelatihan?
+            </h3>
+
+            <p class="text-muted mx-auto mt-3"
+               style="max-width:600px">
+
+                Jelajahi berbagai program pelatihan yang tersedia
+                dan temukan program yang sesuai dengan kebutuhan
+                pengembangan kompetensi Anda.
+
+            </p>
+
+            <a href="daftar-pelatihan.html"
+               class="btn btn-fc mt-3">
+
+                Lihat Pelatihan
+                <i class="bi bi-arrow-right ms-2"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+
+<!-- Footer -->
+<div data-include="partials/footer.html"></div>
+
+
+<!-- Toast -->
+<div class="toast-container position-fixed top-0 end-0 p-3"
+     id="fc-toasts"
+     style="z-index:1100">
+</div>
+
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="assets/js/include.js"></script>
+<script src="assets/js/main.js"></script>
+
+
+<!-- Form Email -->
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const subject = document.getElementById('subject').value.trim();
+    const message = document.getElementById('message').value.trim();
+
+    const recipient = 'fresh_consultant@yahoo.com';
+
+    const body =
+        'Nama: ' + name + '\n' +
+        'Email: ' + email + '\n\n' +
+        'Pesan:\n' + message;
+
+    const mailto =
+        'mailto:' + recipient +
+        '?subject=' + encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(body);
+
+    window.location.href = mailto;
+
+});
+</script>
+
+</body>
+</html>
